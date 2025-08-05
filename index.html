@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Auction Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Local Business Auctions</h1>
+        <nav>
+            <a href="#">Home</a>
+        </nav>
+    </header>
+    <main>
+        <section id="auction-list">
+            <!-- Auctions loaded here by JS -->
+        </section>
+        <section id="auction-detail" class="hidden">
+            <button id="backBtn">&larr; Back to Auctions</button>
+            <div id="auction-data"></div>
+            <form id="bid-form">
+                <input type="number" id="bid-amount" min="1" required>
+                <button type="submit">Place Bid</button>
+            </form>
+            <div id="bid-message"></div>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Local Auction Platform
+    </footer>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
